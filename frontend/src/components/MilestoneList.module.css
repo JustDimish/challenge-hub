@@ -1,0 +1,29 @@
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+.icon {
+  font-size: 0.8rem;
+  width: 16px;
+  text-align: center;
+}
+
+.reached {
+  color: var(--color-text);
+}
+
+.reached .icon {
+  color: #22c55e;
+  font-weight: 700;
+}

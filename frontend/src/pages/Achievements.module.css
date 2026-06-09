@@ -1,0 +1,46 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.page h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.sub {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  margin-top: -1rem;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.section h2 {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.locked {
+  opacity: 0.35;
+  filter: grayscale(0.6);
+}
+
+.empty {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
